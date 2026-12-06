@@ -1,7 +1,6 @@
 # Lab 4: Active Activity — Individual
 
-**Name:** [Your full name]
-**Class:** [Your class, e.g. IKB21004 / section]
+**Name:** [Noor Izzati Nadzirah Binti Suratman]
 
 ---
 
@@ -19,7 +18,6 @@
 
 ![Apache details](environment-apache-php.png)
 
-![MariaDB details](environment-database.png)
 
 ## 2. Own host (Attacker)
 
